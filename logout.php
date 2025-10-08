@@ -6,6 +6,6 @@ $_SESSION = array();
 session_destroy();
 
 // Redirigir al login
-header("Location: login.html?info=sesion_cerrada");
+header("Location: login.php?info=sesion_cerrada");
 exit();
 ?>

@@ -1,6 +1,6 @@
 <?php
 include "session_config.php";
-include "conexion.php";
+include "conexion/conexion.php";
 
 // Controlar el cache
 header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");

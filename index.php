@@ -95,7 +95,7 @@ session_start();
   </li>
   <li><a href="index.php" class="waves-effect"><i class="material-icons">home</i>Inicio</a></li>
   <li><a href="preguntas_frecuentes.html" class="waves-effect"><i class="material-icons">help</i>Preguntas Frecuentes</a></li>
-  <li><a href="quienes_somos.php" class="waves-effect"><i class="material-icons">info</i>¿Quiénes Somos?</a></li>
+  <li><a href="quienes_somos.html" class="waves-effect"><i class="material-icons">info</i>¿Quiénes Somos?</a></li>
   <li><div class="divider"></div></li>
   <li><a href="login.php" class="waves-effect red-text"><i class="material-icons">login</i>Iniciar Sesión</a></li>
   <li><a href="registro.html" class="waves-effect red-text"><i class="material-icons">person_add</i>Regístrate</a></li>

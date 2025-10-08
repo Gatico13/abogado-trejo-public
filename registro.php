@@ -1,5 +1,5 @@
 <?php
-include "conexion.php";
+include "conexion/conexion.php";
 // Verifica conexión
 if ($conn->connect_error) {
     die("Conexión fallida: " . $conn->connect_error);

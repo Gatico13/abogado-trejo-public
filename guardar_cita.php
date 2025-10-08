@@ -1,6 +1,6 @@
 <?php
 session_start();
-include "conexion.php";
+include "conexion/conexion.php";
 
 if (!isset($_SESSION["usuario_id"]) || $_SESSION["rol"] !== "cliente") {
     header("Location: login.html");

@@ -1,6 +1,6 @@
 <?php
 session_start();
-include "conexion.php";
+include "conexion/conexion.php";
 
 header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
 header("Cache-Control: post-check=0, pre-check=0", false);
@@ -143,7 +143,7 @@ if (isset($_POST['subir_archivo']) && isset($_FILES['archivo_extra'])) {
   <li><a href="admin.php"><i class="material-icons">home</i>Inicio</a></li>
   <li><a href="citas_abogado.php"><i class="material-icons">event</i>Gestionar Citas</a></li>
   <li><a href="preguntas_frecuentes_admin.html"><i class="material-icons">help</i>Preguntas Frecuentes</a></li>
-  <li><a href="quienes_somos_admin.php"><i class="material-icons">info</i>¿Quiénes Somos?</a></li>
+  <li><a href="quienes_somos_admin.html"><i class="material-icons">info</i>¿Quiénes Somos?</a></li>
   <li><div class="divider"></div></li>
   <li><a href="logout.php" class="red-text"><i class="material-icons">exit_to_app</i>Cerrar Sesión</a></li>
 </ul>

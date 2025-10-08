@@ -107,7 +107,7 @@ if (!isset($_SESSION["usuario_id"]) || $_SESSION["rol"] !== "cliente") {
   <li><a href="mis_citas.php"><i class="material-icons">today</i>Mis Citas</a></li>
   <li><a href="ver_estado.php"><i class="material-icons">visibility</i>Estado del Caso</a></li>
   <li><a href="preguntas_frecuentes_cliente.html"><i class="material-icons">help</i>Preguntas Frecuentes</a></li>
-  <li><a href="quienes_somos_cliente.php"><i class="material-icons">info</i>¿Quiénes Somos?</a></li>
+  <li><a href="quienes_somos_cliente.html"><i class="material-icons">info</i>¿Quiénes Somos?</a></li>
   <li><div class="divider"></div></li>
   <li><a href="logout.php" class="red-text"><i class="material-icons">exit_to_app</i>Cerrar Sesión</a></li>
 </ul>
