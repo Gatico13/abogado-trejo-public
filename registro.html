@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro - Multistep</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet">
+  <style>
+    @import url(https://fonts.googleapis.com/css?family=Open+Sans);
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Open Sans', sans-serif;
+      background: linear-gradient(135deg, #670d10 0%, #092756 100%);
+    }
+
+    #msform {
+      width: 100%;
+      max-width: 400px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 30px;
+      background: rgba(0, 0, 0, 0.6);
+      border-radius: 8px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+      color: #fff;
+    }
+
+    #msform fieldset {
+      border: none;
+      display: none;
+    }
+
+    #msform fieldset:first-of-type {
+      display: block;
+    }
+
+    #msform h2, #msform h3 {
+      color: #fff;
+      text-align: center;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    input, textarea {
+      width: 100%;
+      margin-bottom: 15px;
+      padding: 10px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 4px;
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+    }
+
+    input:focus, textarea:focus {
+      box-shadow: 0 0 5px #6eb6de;
+    }
+
+    .action-button {
+      background-color: #4a77d4;
+      border: 1px solid #3762bc;
+      color: white;
+      padding: 10px;
+      font-size: 15px;
+      border-radius: 5px;
+      width: 100%;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .action-button:hover {
+      background-color: #3b66c1;
+    }
+
+    #progressbar {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 30px;
+      padding: 0;
+      list-style: none;
+    }
+
+    #progressbar li {
+      width: 33%;
+      text-align: center;
+      font-size: 10px;
+      text-transform: uppercase;
+      color: #ccc;
+      position: relative;
+    }
+
+    #progressbar li.active {
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .card-action {
+      margin-top: 20px;
+    }
+
+    .card-action a {
+      color: #ccc;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    .card-action a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <form id="msform" action="registro.php" method="POST">
+    <ul id="progressbar">
+      <li class="active">Cuenta</li>
+      <li>Finalizar</li>
+    </ul>
+
+    <!-- Paso 1 -->
+    <fieldset>
+      <h2>Crear cuenta</h2>
+      <input type="text" name="nombre" placeholder="Nombre completo" required />
+      <input type="email" name="email" placeholder="Correo electrónico" required />
+      <input type="password" name="password" placeholder="Contraseña" required />
+      <input type="password" name="cpassword" placeholder="Confirmar contraseña" required />
+      <input type="button" name="next" class="next action-button" value="Siguiente" />
+    </fieldset>
+
+    <!-- Paso 3 -->
+    <fieldset>
+      <h2>Finalizar</h2>
+      <p style="text-align:center;">Haz clic en "Registrarse" para crear tu cuenta.</p>
+      <input type="button" name="previous" class="previous action-button" value="Anterior" />
+      <button type="submit" class="action-button">Registrarse</button>
+    </fieldset>
+
+    <div class="card-action center-align">
+      <a href="login.html">¿Ya tienes cuenta? Inicia sesión</a>
+    </div>
+  </form>
+
+  <script>
+    const fieldsets = document.querySelectorAll("fieldset");
+    let current = 0;
+
+    document.querySelectorAll(".next").forEach(btn => {
+      btn.addEventListener("click", () => {
+        fieldsets[current].style.display = "none";
+        fieldsets[++current].style.display = "block";
+        document.querySelectorAll("#progressbar li")[current].classList.add("active");
+      });
+    });
+
+    document.querySelectorAll(".previous").forEach(btn => {
+      btn.addEventListener("click", () => {
+        fieldsets[current].style.display = "none";
+        document.querySelectorAll("#progressbar li")[current].classList.remove("active");
+        fieldsets[--current].style.display = "block";
+      });
+    });
+  </script>
+
+</body>
+</html>

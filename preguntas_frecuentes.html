@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Preguntas Frecuentes - Derecho Penal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <style>
+    body {
+      background: #e3f2fd;
+      padding: 30px;
+    }
+    .collapsible-header {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h4 class="center-align">Preguntas Frecuentes sobre Derecho Penal</h4>
+
+    <ul class="collapsible">
+      <li>
+        <div class="collapsible-header"><i class="material-icons">gavel</i>¿Qué es un delito penal?</div>
+        <div class="collapsible-body"><span>Es toda conducta sancionada por la ley penal, como el robo, homicidio o fraude. Implica una acción u omisión que afecta a la sociedad.</span></div>
+      </li>
+      <li>
+        <div class="collapsible-header"><i class="material-icons">security</i>¿Qué delitos son considerados penales?</div>
+        <div class="collapsible-body"><span>Ejemplos comunes incluyen: homicidio, feminicidio, violación, secuestro, lesiones, robo con violencia, fraude, abuso sexual, entre otros.</span></div>
+      </li>
+      <li>
+        <div class="collapsible-header"><i class="material-icons">timer</i>¿Cuántos años de prisión se imponen por delitos graves?</div>
+        <div class="collapsible-body">
+          <ul>
+            <li>Homicidio calificado: 20 a 50 años</li>
+            <li>Secuestro: 30 a 70 años</li>
+            <li>Violación: 8 a 20 años</li>
+            <li>Robo con violencia: 5 a 15 años</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="collapsible-header"><i class="material-icons">lock</i>¿Qué es la prisión preventiva?</div>
+        <div class="collapsible-body"><span>Es una medida cautelar donde el acusado es privado de su libertad antes del juicio, cuando existe riesgo de fuga o peligro para la víctima.</span></div>
+      </li>
+      <li>
+        <div class="collapsible-header"><i class="material-icons">warning</i>¿Cuál es la diferencia entre delito grave y no grave?</div>
+        <div class="collapsible-body"><span>Un delito grave implica mayor daño a la víctima o a la sociedad, y usualmente conlleva penas de prisión más largas. Los delitos no graves pueden sancionarse con libertad condicional o trabajo comunitario.</span></div>
+      </li>
+    </ul>
+
+    <div class="center-align" style="margin-top: 30px;">
+      <a href="index.php" class="btn blue">Volver al panel</a>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var elems = document.querySelectorAll('.collapsible');
+      M.Collapsible.init(elems);
+    });
+  </script>
+</body>
+</html>
